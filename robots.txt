@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mwapebwalya.github.io/awn-multitrade-bookshop/sitemap.xml
